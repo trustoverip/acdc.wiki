@@ -3,4 +3,4 @@ Is a mechanism by which a program written in one, usually an [interpreted](https
 More on Source: https://en.wikipedia.org/wiki/Foreign_function_interface
 
 ## Relevance in CESR
-| To be written |
+To have the output from RUST, consumed by higher level languages.
