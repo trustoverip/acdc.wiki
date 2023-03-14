@@ -10,4 +10,10 @@ The [SAID](SAID) of a given variant is useful even when it is not the SAID of th
 ## Rule
 The disclosure performed by a presentation exchange MAY be [graduated](graduated-disclosure) and MAY be [contractually](contractually-protected-disclosure) protected.
 
+## Related terms
+[Partial Disclosure](https://github.com/trustoverip/acdc/wiki/partial-disclosure)
+[Selective Disclosure](https://github.com/trustoverip/acdc/wiki/selective-disclosure)
+[Full Disclosure](https://github.com/trustoverip/acdc/wiki/full-disclosure)
+
+
 {TBW check prio 1}
