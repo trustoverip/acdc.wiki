@@ -1,6 +1,6 @@
 The threshold of accountable duplicity (TOAD) is a threshold number `M` that the controller declares to accept accountability for an event when any subset `M` of the `N` witnesses confirm that event. The threshold `M` indicates the minimum number of confirming witnesses the controller deems sufficient given some number `F` of potentially faulty witnesses, given that `M >= N - F`. This enables a controller to provide itself with any degree of protection it deems necessary given this accountability.
 
-A controller declares TOAD in its [key event log (KEL)](key-event-log) during the (key inception event)[inception] and reassigns it during subsequent [rotation events](rotation). 
+A controller declares TOAD in its [key event log (KEL)](key-event-log) during the (key inception event)[inception-event] and reassigns it during subsequent [rotation events](rotation-event). 
 
 What may be sufficient for a controller may not be sufficient for a validator. To clarify, let `MC` denote the threshold size of a sufficient agreement from the perspective of a controller and let `MV` denote the threshold size of a sufficient agreement from the perspective of a validator. Typically, `MV >= MC`. 
 
