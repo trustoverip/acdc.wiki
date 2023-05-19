@@ -13,4 +13,4 @@ How these events are ordered and their dependence on previous operations is impo
 ## Change control authority
 In the 2022 implementation of [KeriPy](keripy) two [rotations](key-rotation) were required to _change_ control authority.
 In new rotation rules, you can rotate to new keys that aren't in the prior next key [digests](digest). You just need to reach the appropriate thresholds of [prior next threshold](prior-next-threshold) and [current signing threshold](current-signing-threshold). So you now only need one rotation to change control authority.\
-**Note**: This change was the forcing function to require [dual index codes](dual-index-codes) in CESR.
+**Note**: This change was the forcing function to require [dual indexed codes](dual-indexed-codes) in CESR.
