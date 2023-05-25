@@ -11,6 +11,6 @@ For the code of this example, see this [section 11.1 in Github](https://weboftru
 We can use all the tools available for issuance and presentation we already have.
 
 ## How the process work
-Similar to a presentation exchange, a verifier will first asked for what they are looking for, secondly the discloser can create the dataset and publish only the structure and the fields, thirdly therefore a compact ACDC will be issued (you publish the fields, not the content) and then you asked to sign it first. After signing the disclosee can get the content associated with the on-the-fly contract.
+Similar to a presentation exchange, a verifier will first be asked for what they are looking for, secondly the discloser creates the dataset and publishes only the structure and the fields. To accomplish this, thirdly a compact ACDC will be issued (you publish the fields, not the content) and then issuer asks to sign it first. After signing, the disclosee can get the content associated with the on-the-fly contract.
 
 More at [Github source](https://weboftrust.github.io/ietf-acdc/draft-ssmith-acdc.html#name-disclosure-specific-bespoke) 
