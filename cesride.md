@@ -16,6 +16,7 @@ Each primitive will have methods attached to it that permit one to generate and 
 * `.qb2()` - qualified base-2 representation of cryptographic material as octets (bytes)
 * `.code()` - qualifying code (describes the type of cryptographic material)
 * `.raw()` - raw cryptographic material (unqualified) as octets (bytes)
+
 [Source](https://github.com/WebOfTrust/cesride#terminology) by Jason Colburne
 
 ## Related
