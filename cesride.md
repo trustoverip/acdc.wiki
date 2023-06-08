@@ -1,7 +1,7 @@
 ## Definition
 is concerned with parsing CESR primitives.
 
-## Cesride is built from cryptographic primitives that are named clearly and concisely. There are:
+Cesride is built from cryptographic primitives that are named clearly and concisely. There are:
 * [Diger](diger)
 * [Verfer](verfer)
 * [Signer](signer) 
