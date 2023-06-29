@@ -5,3 +5,6 @@ ToIP Trust Spanning Layer Group realized we do have a secure authentication laye
 Related:
 https://www.usenix.org/system/files/sec22-cohen.pdf
 
+
+Tech meet KERI [recording]() from minute 35, date June 29 2023
+
